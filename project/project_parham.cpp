@@ -25,13 +25,13 @@ const string DIRECTION_NAMES[NUM_DIRECTIONS] = {
 };
 
 void xmasready() {
-    cout << "Christmas Eve is ready!" << endl;
+    cout << "\nChristmas Eve is ready!" << endl;
     cout << "You found the toy's missing gear and repaired the bottom of the sleigh." << endl;
     cout << "Santa can leave on time and deliver every present. Great work!" << endl;
 }
 
 void xmasdelay() {
-    cout << "Christmas Eve is delayed." << endl;
+    cout << "\nChristmas Eve is delayed." << endl;
     cout << "The other elves will help finish the remaining preparations,";
     cout << "but some presents may arrive late." << endl;
 }
