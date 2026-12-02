@@ -30,6 +30,7 @@ void xmasready() {
     cout << "Santa can leave on time and deliver every present. Great work!" << endl;
 }
 
+ // this ending happens when u quit after delivering the letter
 void xmasdelay() {
     cout << "\nChristmas Eve is delayed." << endl;
     cout << "The other elves will help finish the remaining preparations,";
