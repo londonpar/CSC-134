@@ -54,7 +54,7 @@ int main(){
     cout << "Welcome To Santa's Workshop!" << endl;
     cout << "As a new elf, you will help prepare Santa's Christmas Eve deliveries!" << endl;
     cout << "Let's begin by telling us your name: ";
-    cin  >> name;
+    getline(cin, name);
     cout << "Welcome " << name << " ! ";
     cout << "Find Santa's letter, then help with the toy and sleigh preparations!";
 
